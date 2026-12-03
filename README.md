@@ -2,6 +2,16 @@
 
 ![Animated banner: Awesome AI Model Gateway & Observability — AI gateways, LLM proxies, OpenTelemetry tracing and FinOps](assets/banner.svg)
 
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-AI-Model-Gateway-Observability/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-AI-Model-Gateway-Observability?style=flat-square" alt="MIT License" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-AI-Model-Gateway-Observability/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-AI-Model-Gateway-Observability/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-AI-Model-Gateway-Observability?style=flat-square" alt="GitHub stars" /></a>
+</p>
+<p align="right">
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 **The curated list of AI gateways, LLM proxies, model routers and OpenTelemetry-native LLM observability platforms — open-source and commercial, with real pricing and free-tier limits.**
 
 If you are searching for an **AI gateway**, an **LLM proxy**, a **unified LLM API**, **LLM observability**, **LLM tracing with OpenTelemetry**, **LLM cost tracking / FinOps**, **semantic caching**, **token rate limiting**, or a **model router** that balances cost, latency and quality across OpenAI, Anthropic, Gemini, Bedrock, Azure and self-hosted models, this list is for you.
