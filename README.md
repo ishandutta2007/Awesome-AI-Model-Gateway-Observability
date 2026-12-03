@@ -8,9 +8,9 @@ If you are searching for an **AI gateway**, an **LLM proxy**, a **unified LLM AP
 
 Every project below is maintained, production-used and ranked by GitHub stars. The commercial section is a side-by-side comparison of entry-tier prices, free-forever quotas and company size, so you can shortlist an AI gateway or LLM observability vendor in minutes instead of reading twelve pricing pages.
 
-## What you will find in this list
+## 🎯 What you will find in this list
 
-- 🔀 **AI gateways and LLM proxies** — OpenAI-compatible endpoints with retries, fallbacks, virtual keys, budgets and built-in telemetry.
+- 🚪 **AI gateways and LLM proxies** — OpenAI-compatible endpoints with retries, fallbacks, virtual keys, budgets and built-in telemetry.
 - 📈 **OpenTelemetry-native LLM tracing** — span-level traces, prompt/response logging and evaluation for LLM and agent workloads.
 - 💸 **LLM FinOps and cost observability** — token spend attribution, per-user and per-key cost dashboards, budget alerts.
 - 🧠 **Model routers, load balancers and semantic caches** — route each prompt to the cheapest model that still meets your quality bar.
@@ -18,11 +18,11 @@ Every project below is maintained, production-used and ranked by GitHub stars. T
 - 🖥️ **Self-hosted inference telemetry** — vLLM and GPU monitoring with Prometheus, Grafana and DCGM.
 - 🏢 **SaaS AI gateway and observability platforms** — pricing, free tiers and vendor size in one table.
 
-## Who this list is for
+## 👥 Who this list is for
 
 Platform engineers and SREs running LLM traffic in production, AI engineers choosing a gateway or tracing backend, and FinOps teams who need per-team token cost attribution. Whether you self-host LiteLLM, Langfuse or Envoy AI Gateway, or buy Datadog, Databricks or Cloudflare, the goal is the same: **observe every model call, control spend, and keep latency predictable**.
 
-## Contents
+## 📚 Contents
 
 - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
 - [Open-Source Software](#open-source-software)
@@ -37,11 +37,11 @@ Platform engineers and SREs running LLM traffic in production, AI engineers choo
 
 ---
 
-## Open-Source Software
+## 🧩 Open-Source Software
 
 Each category is sorted by GitHub star count (descending, December 2026); the star badge links to that repository's stargazers page.
 
-### Unified LLM Proxies & Gateways with Built-In Observability
+### 🔀 Unified LLM Proxies & Gateways with Built-In Observability
 
 * **[LiteLLM Proxy](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers) - Leading open-source AI gateway and proxy server providing a unified OpenAI-compatible API across 100+ LLMs with spend tracking, virtual keys, latency logs, and OpenTelemetry exports.
 * **[New API](https://github.com/Calcium-Ion/new-api)** [![GitHub stars](https://img.shields.io/github/stars/Calcium-Ion/new-api?style=social&color=white)](https://github.com/Calcium-Ion/new-api/stargazers) - Feature-rich open-source AI model gateway and observability portal supporting real-time TPM/RPM monitoring, cost analytics, and multi-channel load balancing.
@@ -51,7 +51,7 @@ Each category is sorted by GitHub star count (descending, December 2026); the st
 * **[Bifrost (Maxim AI)](https://github.com/maximhq/bifrost)** [![GitHub stars](https://img.shields.io/github/stars/maximhq/bifrost?style=social&color=white)](https://github.com/maximhq/bifrost/stargazers) - Ultra-low-latency open-source AI gateway written in Go featuring drop-in OpenAI/Anthropic compatibility, OpenTelemetry metrics, and semantic caching.
 * **[Helicone](https://github.com/Helicone/helicone)** [![GitHub stars](https://img.shields.io/github/stars/Helicone/helicone?style=social&color=white)](https://github.com/Helicone/helicone/stargazers) - Open-source LLM observability gateway logging requests, latency, token spend, user rate limits, caching, and custom metadata via a single proxy URL change.
 
-### OpenTelemetry-Native LLM Tracing, Analytics & FinOps Observability
+### 📈 OpenTelemetry-Native LLM Tracing, Analytics & FinOps Observability
 
 * **[Langfuse](https://github.com/langfuse/langfuse)** [![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers) - Open-source LLM engineering and observability platform integrating seamlessly with LiteLLM, OpenAI, and LangChain for nested trace inspection, token cost analytics, and evals.
 * **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers) - Open-source AI platform with native GenAI tracing (OpenTelemetry-compatible spans), evaluation harnesses, prompt versioning, and a model gateway for 100+ providers.
@@ -64,7 +64,7 @@ Each category is sorted by GitHub star count (descending, December 2026); the st
 * **[OpenInference](https://github.com/Arize-ai/openinference)** [![GitHub stars](https://img.shields.io/github/stars/Arize-ai/openinference?style=social&color=white)](https://github.com/Arize-ai/openinference/stargazers) - Open-source OpenTelemetry instrumentation spec and SDKs for LLM applications, the convention behind Phoenix and many tracing backends.
 * **[Langtrace](https://github.com/Scale3-Labs/langtrace)** [![GitHub stars](https://img.shields.io/github/stars/Scale3-Labs/langtrace?style=social&color=white)](https://github.com/Scale3-Labs/langtrace/stargazers) - OpenTelemetry-based open-source tracing and evaluation SDK for LLM apps, agents, and gateways with self-hostable dashboards.
 
-### Cloud-Native & Envoy-Based AI API Gateways
+### ☁️ Cloud-Native & Envoy-Based AI API Gateways
 
 * **[Kong Gateway (OSS) with AI Plugins](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers) - Cloud-native API gateway featuring open-source AI Proxy, AI Prompt Guard, AI Rate Limiting, and Prometheus/OpenTelemetry logging plugins.
 * **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers) - High-performance open-source API gateway built on NGINX and LuaJIT with native `ai-proxy`, token rate-limiting, and observability plugins.
@@ -72,13 +72,13 @@ Each category is sorted by GitHub star count (descending, December 2026); the st
 * **[kgateway (formerly Gloo Gateway)](https://github.com/kgateway-dev/kgateway)** [![GitHub stars](https://img.shields.io/github/stars/kgateway-dev/kgateway?style=social&color=white)](https://github.com/kgateway-dev/kgateway/stargazers) - CNCF open-source Kubernetes-native API and AI gateway supporting token telemetry, prompt enrichment, guardrail webhooks, and MCP routing.
 * **[Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white)](https://github.com/envoyproxy/ai-gateway/stargazers) - Official open-source AI gateway built on Envoy Proxy providing token-based rate limiting, Prometheus/OTel metrics, and multi-provider routing.
 
-### Intelligent Model Routers, Load Balancers & Semantic Caching
+### 🧠 Intelligent Model Routers, Load Balancers & Semantic Caching
 
 * **[GPTCache (Zilliz)](https://github.com/zilliztech/GPTCache)** [![GitHub stars](https://img.shields.io/github/stars/zilliztech/GPTCache?style=social&color=white)](https://github.com/zilliztech/GPTCache/stargazers) - Open-source semantic cache library for storing and retrieving LLM responses based on vector similarity to reduce gateway latency and API spend.
 * **[Arch Gateway (Katanemo)](https://github.com/katanemo/archgw)** [![GitHub stars](https://img.shields.io/github/stars/katanemo/archgw?style=social&color=white)](https://github.com/katanemo/archgw/stargazers) - Intelligent open-source prompt and edge gateway built on Envoy for intent-based routing, resilience, and observability across agentic workloads.
 * **[RouteLLM (LMSYS)](https://github.com/lm-sys/RouteLLM)** [![GitHub stars](https://img.shields.io/github/stars/lm-sys/RouteLLM?style=social&color=white)](https://github.com/lm-sys/RouteLLM/stargazers) - Open-source framework for serving and evaluating ML-driven LLM routers that dynamically balance cost and quality across models.
 
-### Self-Hosted Inference Telemetry & GPU Monitoring
+### 🖥️ Self-Hosted Inference Telemetry & GPU Monitoring
 
 * **[Grafana + Prometheus LLM Dashboards](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) - Open-source observability stack widely paired with LiteLLM, vLLM, and OpenLLMetry to visualize TTFT (Time to First Token), TPOT, and token spend.
 * **[vLLM Production Stack / AIBrix](https://github.com/vllm-project/production-stack)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/production-stack?style=social&color=white)](https://github.com/vllm-project/production-stack/stargazers) - Cloud-native open-source control plane for vLLM offering KV-cache-aware routing, Prometheus metrics, and distributed inference load balancing.
@@ -89,17 +89,17 @@ Each category is sorted by GitHub star count (descending, December 2026); the st
 
 
 
-## Sector Overview & Market Dynamics
+## 🧭 Sector Overview & Market Dynamics
 
-**Market size.** AI gateways and LLM observability sit on top of the inference layer, which third-party analysts size at roughly **$80–110B in 2026** (AI API + AI inference spend combined). The gateway/observability software slice is much smaller — commonly estimated at **$3–6B today** and growing around **30% a year** toward **$15–20B by 2030**, as token spend, multi-model routing and FinOps tooling move from experiments into production budgets.
+**📏 Market size.** AI gateways and LLM observability sit on top of the inference layer, which third-party analysts size at roughly **$80–110B in 2026** (AI API + AI inference spend combined). The gateway/observability software slice is much smaller — commonly estimated at **$3–6B today** and growing around **30% a year** toward **$15–20B by 2030**, as token spend, multi-model routing and FinOps tooling move from experiments into production budgets.
 
-**Structure.** The market is **moderately fragmented and consolidating quickly**. On the supply side the model layer is winner-take-all-ish (a handful of frontier labs capture most spend), but the control layer is crowded: dozens of focused startups, open-source gateways with tens of thousands of GitHub stars, and every incumbent observability vendor (Datadog, New Relic, Databricks, Kong, Palo Alto Networks, Cloudflare) shipping its own gateway. No single vendor holds a dominant share, yet the last 18 months of M&A — Palo Alto buying Portkey, Stripe buying OpenRouter, Datadog and New Relic bundling AI tracing into existing APM contracts — point to a **platform land-grab** rather than a pure winner-take-all outcome. Differentiation is shifting from "can you proxy a model" to governance, guardrails, cost attribution and compliance, which favours vendors with distribution.
+**🕸️ Structure.** The market is **moderately fragmented and consolidating quickly**. On the supply side the model layer is winner-take-all-ish (a handful of frontier labs capture most spend), but the control layer is crowded: dozens of focused startups, open-source gateways with tens of thousands of GitHub stars, and every incumbent observability vendor (Datadog, New Relic, Databricks, Kong, Palo Alto Networks, Cloudflare) shipping its own gateway. No single vendor holds a dominant share, yet the last 18 months of M&A — Palo Alto buying Portkey, Stripe buying OpenRouter, Datadog and New Relic bundling AI tracing into existing APM contracts — point to a **platform land-grab** rather than a pure winner-take-all outcome. Differentiation is shifting from "can you proxy a model" to governance, guardrails, cost attribution and compliance, which favours vendors with distribution.
 
-## SaaS / Hosted Platforms
+## 🏢 SaaS / Hosted Platforms
 
 Prices are list prices in USD from each vendor's own pricing page (checked December 2026) and cover only the gateway/observability layer — model tokens, cloud egress and any underlying platform usage are billed separately. Rows are sorted **by company size, largest first**: disclosed annual revenue where available, otherwise valuation or acquisition price, otherwise total capital raised.
 
-| Platform | Company size (revenue / valuation) | What it does | Pricing (entry paid tier) | Free tier / free trial |
+| 🔌 Platform | 📊 Company size (revenue / valuation) | 🛠️ What it does | 💵 Pricing (entry paid tier) | 🆓 Free tier / free trial |
 | --- | --- | --- | --- | --- |
 | [Databricks Mosaic AI Gateway](https://www.databricks.com/product/ai-gateway) (Unity AI Gateway) | **$190B** valuation; **$7B+** revenue run-rate (Aug 2026) | Enterprise model governance, rate limits, fallbacks and payload logging inside Databricks. | No gateway subscription — billed in **DBUs per second**; AI/ML pay-as-you-go from **≈$0.07/DBU**, payload logging and usage tracking metered on top. | **Free Edition** (no card) plus a **14-day trial with credits**; query permissions, rate limits, fallbacks and traffic splitting are free of charge. |
 | [Datadog LLM Observability](https://www.datadoghq.com/product/llm-observability/) (Agent Observability) | **~$59B** market cap; **$4.28B** LTM revenue (Sep 2026) | End-to-end LLM/agent tracing, cost attribution and quality monitoring. | **$160/month** billed annually (100,000 LLM spans, 15-day retention), then **$3.50 per extra 10,000 spans** ($200/month month-to-month, $240 on-demand); 30/60/90-day retention $6.50/$8/$9 per 10K spans. | **Free forever** tier: **40,000 LLM spans/month**, 15-day trace retention, unlimited context and evals, 1 seat, no credit card. |
