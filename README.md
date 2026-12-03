@@ -34,16 +34,18 @@ Platform engineers and SREs running LLM traffic in production, AI engineers choo
 
 ## 📚 Contents
 
-- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [Open-Source Software](#open-source-software)
-  - [Unified LLM Proxies & Gateways with Built-In Observability](#unified-llm-proxies--gateways-with-built-in-observability)
-  - [OpenTelemetry-Native LLM Tracing, Analytics & FinOps Observability](#opentelemetry-native-llm-tracing-analytics--finops-observability)
-  - [Cloud-Native & Envoy-Based AI API Gateways](#cloud-native--envoy-based-ai-api-gateways)
-  - [Intelligent Model Routers, Load Balancers & Semantic Caching](#intelligent-model-routers-load-balancers--semantic-caching)
-  - [Self-Hosted Inference Telemetry & GPU Monitoring](#self-hosted-inference-telemetry--gpu-monitoring)
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-- [Contributing](#contributing)
-- [License](#license)
+- [Open-Source Software](#-open-source-software)
+  - [Unified LLM Proxies & Gateways with Built-In Observability](#-unified-llm-proxies--gateways-with-built-in-observability)
+  - [OpenTelemetry-Native LLM Tracing, Analytics & FinOps Observability](#-opentelemetry-native-llm-tracing-analytics--finops-observability)
+  - [Cloud-Native & Envoy-Based AI API Gateways](#-cloud-native--envoy-based-ai-api-gateways)
+  - [Intelligent Model Routers, Load Balancers & Semantic Caching](#-intelligent-model-routers-load-balancers--semantic-caching)
+  - [Self-Hosted Inference Telemetry & GPU Monitoring](#-self-hosted-inference-telemetry--gpu-monitoring)
+- [Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [Contributing](#-contributing)
+- [Support](#-support)
+- [License](#-license)
+- [Star History](#star-history)
 
 ---
 
@@ -123,6 +125,35 @@ Prices are list prices in USD from each vendor's own pricing page (checked Decem
 | [Martian](https://withmartian.com) | **~$32M** raised (PitchBook) | Learned model router picking the best LLM per prompt on cost, latency and quality. | No published platform fee; routed requests are billed at **pass-through model prices** listed in `/v1/models` (e.g. GPT-4.1 **$2/$8 per 1M** input/output tokens, Claude Sonnet 4.5 **$3/$15 per 1M**); Enterprise routers quoted. | **Free developer signup** with a limited allotment of routed requests before pay-as-you-go billing starts; no card required to start. |
 | [Helicone Cloud](https://helicone.ai) | **~$5.5M** raised; acquired in 2026 | Hosted LLM observability plus gateway with cost tracking, caching and request replay. | **$79/month** Pro (unlimited seats, 1-month retention, HQL), **$799/month** Team (5 orgs, SOC 2 + HIPAA, 3-month retention); usage-based above 10K requests. | **Free forever** Hobby: **10,000 requests/month, 1 GB storage**, 1 seat, 7-day retention, 10 logs/min ingestion. Pro/Team include a **7-day free trial**. |
 | [Respan](https://www.respan.ai) (formerly Keywords AI) | **~$5.5M** raised (seed, Mar 2026) | Gateway + observability with 250+ models, traces, spend tracking and evals. | **$199/month** Team plan (billed yearly), with Enterprise quoted. | **Free forever** plan: **100,000 logs, 1,000 scores, 5 datasets, 2 evaluators, 10 prompts**; no credit card required. |
+
+
+## 🤝 Contributing
+
+Found a project that belongs here, or a price that has gone stale? Contributions are welcome:
+
+1. Open an issue describing the addition or correction, or
+2. Fork the repo, add your entry in the matching section (keep each category sorted by stars), and open a pull request.
+
+Please keep entries to a single line: **name → link → one-sentence description**, and cite the vendor's own pricing page for pricing changes.
+
+## 💖 Support
+
+Thank you for reading this far — this list only gets better because people like you star it, share it and send pull requests. 🙏
+
+If it saved you a few hours of vendor research, here is how you can say thanks:
+
+- ⭐ **Star** this repository so more engineers can find it.
+- 🍴 **Fork** it and keep your own shortlist, or improve the list with a PR.
+- 📣 **Share** it on X, LinkedIn, Reddit or with your team.
+- ☕ **Buy me a coffee** — sponsorships keep the list curated and current.
+
+<p align="center">
+  <a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-%E2%98%95%20Sponsor-ffdd00?style=for-the-badge&logo=githubsponsors&logoColor=black" alt="Buy me a coffee — sponsor this project" /></a>
+</p>
+
+## 📄 License
+
+Released under the [MIT License](LICENSE). Each listed project keeps its own license — check it before shipping.
 
 ## Star History
 
