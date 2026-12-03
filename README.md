@@ -128,28 +128,19 @@ A curated list of the best open-source AI model gateways & observability softwar
 
 ## SaaS / Hosted Platforms
 
+Prices are list prices in USD from each vendor's own pricing page (checked December 2026) and cover only the gateway/observability layer — model tokens, cloud egress and any underlying platform usage are billed separately.
 
-
-* [Cloudflare AI Gateway](https://cloudflare.com) - Global edge AI proxy providing real-time analytics, caching, rate limiting, request logging, dynamic model routing, and DLP guardrails across AI providers.
-
-* [Portkey Cloud](https://portkey.ai) - Managed enterprise AI gateway and observability platform offering SOC2/HIPAA compliance, deep request traces, virtual keys, semantic caching, and automated fallbacks.
-
-* [Helicone Cloud](https://helicone.ai) - Hosted AI gateway and LLM observability suite delivering real-time cost tracking, user analytics, semantic caching, rate limiting, and request replay.
-
-* [Databricks Mosaic AI Gateway](https://databricks.com) - Enterprise governance and observability service inside Databricks providing centralized credential management, rate limiting, usage tracking, and payload logging.
-
-* [Kong Konnect AI Gateway](https://konghq.com) - Enterprise SaaS API and AI governance platform offering multi-LLM routing, token usage analytics, rate limiting, and centralized telemetry.
-
-* [OpenRouter](https://openrouter.ai) - Unified cloud model router and marketplace giving developers access to hundreds of commercial and open-weights LLMs through a single API with spend and latency tracking.
-
-* [Martian](https://withmartian.com) - Intelligent cloud model router dynamically selecting the optimal LLM for every prompt in real time based on cost, latency, and quality benchmarks.
-
-* [Unify](https://unify.ai) - Managed LLM routing and live benchmarking platform that automatically directs requests to the best model and provider for your quality, cost, and speed targets.
-
-* [Keywords AI](https://keywordsai.co) - Unified LLM gateway and observability platform enabling teams to route across 250+ models, inspect traces, track token spend, and run production evals.
-
-* [LangSmith](https://langchain.com) - Unified DevOps and observability platform for LLM applications featuring trace debugging, latency/cost dashboards, prompt management, and online evaluations.
-
-* [Datadog LLM Observability](https://datadoghq.com) - Enterprise cloud monitoring solution providing end-to-end tracing, token cost attribution, drift detection, and performance insights across AI gateways and models.
-
-* [New Relic AI Monitoring (AIM)](https://newrelic.com) - Full-stack APM and AI observability suite offering visibility into LLM response quality, token consumption, latency, and model performance.
+| Platform | What it does | Pricing (entry paid tier) | Free tier / free trial |
+| --- | --- | --- | --- |
+| [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Edge AI proxy with analytics, caching, rate limiting, logging and DLP guardrails. | Core features $0 on every plan; Workers Paid **$5/month** (10M requests, 10M logs per gateway); Unified Billing adds a 5% fee on purchased credits. | **Free forever** on Workers Free: core gateway, 10 gateways, 100,000 stored logs total across all gateways. |
+| [Portkey Cloud](https://portkey.ai) (now Prisma AIRS AI Gateway) | Managed AI gateway with virtual keys, guardrails, semantic caching and traces. | **$49/month** Production tier (100,000 recorded logs), then **$9 per extra 100,000** up to 3M; Enterprise quoted (10M+ logs). | **Free forever** Developer tier: **10,000 recorded logs/month**, 3-day log retention, 1 guardrail config; requests beyond the cap still run but are not logged. |
+| [Helicone Cloud](https://helicone.ai) | Hosted LLM observability plus gateway with cost tracking, caching and request replay. | **$79/month** Pro (unlimited seats, 1-month retention, HQL), **$799/month** Team (5 orgs, SOC 2 + HIPAA, 3-month retention); usage-based above 10K requests. | **Free forever** Hobby: **10,000 requests/month, 1 GB storage**, 1 seat, 7-day retention, 10 logs/min ingestion. Pro/Team include a **7-day free trial**. |
+| [Databricks Mosaic AI Gateway](https://www.databricks.com/product/ai-gateway) (Unity AI Gateway) | Enterprise model governance, rate limits, fallbacks and payload logging inside Databricks. | No gateway subscription — billed in **DBUs per second**; AI/ML pay-as-you-go from **≈$0.07/DBU**, payload logging and usage tracking metered on top. | **Free Edition** (no card) plus a **14-day trial with credits**; query permissions, rate limits, fallbacks and traffic splitting are free of charge. |
+| [Kong Konnect AI Gateway](https://konghq.com/products/kong-ai-gateway) | Enterprise API + AI governance with token analytics and multi-LLM routing. | **Plus from $25/month** (serverless control plane) + **$200 per additional 1M requests**; hybrid AI control plane **$200/month**, Dedicated Cloud **$500/month**; **$100/month per AI model** beyond 5 models. | **No free forever tier** — **30-day free trial** of Konnect Plus (no card) with 1M requests/month included and no gateway limits during the trial. |
+| [OpenRouter](https://openrouter.ai) | Unified router/marketplace for 700+ models with spend and latency tracking. | **No subscription** — inference at provider list price plus **5.5% fee on credit purchases** (8% Business, $0.80 minimum top-up fee); BYOK free up to $25,000/month of list-price usage. | **Free forever** plan: 25+ `:free` models from 4 providers, **20 requests/min and 50 requests/day**, raised to **1,000/day** after a one-time $10 credit purchase. |
+| [Martian](https://withmartian.com) | Learned model router picking the best LLM per prompt on cost, latency and quality. | No published platform fee; routed requests are billed at **pass-through model prices** listed in `/v1/models` (e.g. GPT-4.1 **$2/$8 per 1M** input/output tokens, Claude Sonnet 4.5 **$3/$15 per 1M**); Enterprise routers quoted. | **Free developer signup** with a limited allotment of routed requests before pay-as-you-go billing starts; no card required to start. |
+| [Unify](https://unify.ai) | Benchmark-driven router that sends each request to the best model/provider. | **Team $75/month** including **30,000 workspace credits** (about 100–300 credits per quick task, 2,000–5,000 per project); Enterprise quoted. | **Starter credits free on signup** (no credit card); they expire after the introductory period and no free-forever monthly quota is published. |
+| [Keywords AI](https://keywordsai.co) (now Respan) | Gateway + observability with 250+ models, traces, spend tracking and evals. | **$199/month** Team plan (billed yearly), with Enterprise quoted. | **Free forever** plan: **100,000 logs, 1,000 scores, 5 datasets, 2 evaluators, 10 prompts**; no credit card required. |
+| [LangSmith](https://www.langchain.com/langsmith) | Tracing, evals and prompt management for LLM and agent applications. | **$39/seat/month** Plus (10,000 base traces included, unlimited seats), then pay-as-you-go at **$1.00 per LSU** (≈$0.005 per extra trace); Enterprise quoted. | **Free forever** Developer: **1 seat, 5,000 base traces/month**, 14-day trace retention, unlimited evaluations on self-hosted graders, community support. |
+| [Datadog LLM Observability](https://www.datadoghq.com/product/llm-observability/) (Agent Observability) | End-to-end LLM/agent tracing, cost attribution and quality monitoring. | **$160/month** billed annually (100,000 LLM spans, 15-day retention), then **$3.50 per extra 10,000 spans** ($200/month month-to-month, $240 on-demand); 30/60/90-day retention $6.50/$8/$9 per 10K spans. | **Free forever** tier: **40,000 LLM spans/month**, 15-day trace retention, unlimited context and evals, 1 seat, no credit card. |
+| [New Relic AI Monitoring](https://newrelic.com/platform/ai-monitoring) | APM-grade AI observability for response quality, tokens, latency and cost. | **Pro $349 per full-platform user/month** (annual) plus **$0.40/GB** data ingest; Advanced Compute metered per CCU. | **Free forever**: **100 GB data ingest/month + 1 full platform user**, unlimited basic users, 500 synthetic checks, no credit card. |
