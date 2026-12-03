@@ -126,6 +126,12 @@ A curated list of the best open-source AI model gateways & observability softwar
 
 
 
+## Sector Overview & Market Dynamics
+
+**Market size.** AI gateways and LLM observability sit on top of the inference layer, which third-party analysts size at roughly **$80–110B in 2026** (AI API + AI inference spend combined). The gateway/observability software slice is much smaller — commonly estimated at **$3–6B today** and growing around **30% a year** toward **$15–20B by 2030**, as token spend, multi-model routing and FinOps tooling move from experiments into production budgets.
+
+**Structure.** The market is **moderately fragmented and consolidating quickly**. On the supply side the model layer is winner-take-all-ish (a handful of frontier labs capture most spend), but the control layer is crowded: dozens of focused startups, open-source gateways with tens of thousands of GitHub stars, and every incumbent observability vendor (Datadog, New Relic, Databricks, Kong, Palo Alto Networks, Cloudflare) shipping its own gateway. No single vendor holds a dominant share, yet the last 18 months of M&A — Palo Alto buying Portkey, Stripe buying OpenRouter, Datadog and New Relic bundling AI tracing into existing APM contracts — point to a **platform land-grab** rather than a pure winner-take-all outcome. Differentiation is shifting from "can you proxy a model" to governance, guardrails, cost attribution and compliance, which favours vendors with distribution.
+
 ## SaaS / Hosted Platforms
 
 Prices are list prices in USD from each vendor's own pricing page (checked December 2026) and cover only the gateway/observability layer — model tokens, cloud egress and any underlying platform usage are billed separately. Rows are sorted **by company size, largest first**: disclosed annual revenue where available, otherwise valuation or acquisition price, otherwise total capital raised.
