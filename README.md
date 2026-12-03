@@ -42,84 +42,50 @@ A curated list of the best open-source AI model gateways & observability softwar
 
 ## Open-Source Software
 
-
+Each category is sorted by GitHub star count (descending, December 2026); the star badge links to that repository's stargazers page.
 
 ### Unified LLM Proxies & Gateways with Built-In Observability
 
-
-
-* [LiteLLM Proxy](https://litellm.ai) - Leading open-source AI gateway and proxy server providing a unified OpenAI-compatible API across 100+ LLMs with spend tracking, virtual keys, latency logs, and OpenTelemetry exports. ([Source Code](https://github.com))
-
-* [Helicone](https://helicone.ai) - Open-source LLM observability gateway logging requests, latency, token spend, user rate limits, caching, and custom metadata via a single proxy URL change. ([Source Code](https://github.com))
-
-* [Portkey AI Gateway](https://portkey.ai) - Blazing-fast open-source AI gateway written in TypeScript supporting 250+ models, automatic retries, fallbacks, semantic caching, and real-time request tracing. ([Source Code](https://github.com))
-
-* [TensorZero](https://tensorzero.com) - Open-source industrial-grade LLM gateway, observability, and optimization engine written in Rust with ClickHouse telemetry storage and feedback loops. ([Source Code](https://github.com))
-
-* [Bifrost (Maxim AI)](https://github.com) - Ultra-low-latency open-source AI gateway written in Go featuring drop-in OpenAI/Anthropic compatibility, OpenTelemetry metrics, and semantic caching.
-
-* [One API](https://github.com) - Open-source LLM API management and distribution gateway unifying multiple providers with detailed token usage logs, quota dashboards, and channel health checks.
-
-* [New API](https://github.com) - Feature-rich open-source AI model gateway and observability portal supporting real-time TPM/RPM monitoring, cost analytics, and multi-channel load balancing.
-
-
+* **[LiteLLM Proxy](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers) - Leading open-source AI gateway and proxy server providing a unified OpenAI-compatible API across 100+ LLMs with spend tracking, virtual keys, latency logs, and OpenTelemetry exports.
+* **[New API](https://github.com/Calcium-Ion/new-api)** [![GitHub stars](https://img.shields.io/github/stars/Calcium-Ion/new-api?style=social&color=white)](https://github.com/Calcium-Ion/new-api/stargazers) - Feature-rich open-source AI model gateway and observability portal supporting real-time TPM/RPM monitoring, cost analytics, and multi-channel load balancing.
+* **[One API](https://github.com/songquanpeng/one-api)** [![GitHub stars](https://img.shields.io/github/stars/songquanpeng/one-api?style=social&color=white)](https://github.com/songquanpeng/one-api/stargazers) - Open-source LLM API management and distribution gateway unifying multiple providers with detailed token usage logs, quota dashboards, and channel health checks.
+* **[Portkey AI Gateway](https://github.com/Portkey-AI/gateway)** [![GitHub stars](https://img.shields.io/github/stars/Portkey-AI/gateway?style=social&color=white)](https://github.com/Portkey-AI/gateway/stargazers) - Blazing-fast open-source AI gateway written in TypeScript supporting 250+ models, automatic retries, fallbacks, semantic caching, and real-time request tracing.
+* **[TensorZero](https://github.com/tensorzero/tensorzero)** [![GitHub stars](https://img.shields.io/github/stars/tensorzero/tensorzero?style=social&color=white)](https://github.com/tensorzero/tensorzero/stargazers) - Open-source industrial-grade LLM gateway, observability, and optimization engine written in Rust with ClickHouse telemetry storage and feedback loops.
+* **[Bifrost (Maxim AI)](https://github.com/maximhq/bifrost)** [![GitHub stars](https://img.shields.io/github/stars/maximhq/bifrost?style=social&color=white)](https://github.com/maximhq/bifrost/stargazers) - Ultra-low-latency open-source AI gateway written in Go featuring drop-in OpenAI/Anthropic compatibility, OpenTelemetry metrics, and semantic caching.
+* **[Helicone](https://github.com/Helicone/helicone)** [![GitHub stars](https://img.shields.io/github/stars/Helicone/helicone?style=social&color=white)](https://github.com/Helicone/helicone/stargazers) - Open-source LLM observability gateway logging requests, latency, token spend, user rate limits, caching, and custom metadata via a single proxy URL change.
 
 ### OpenTelemetry-Native LLM Tracing, Analytics & FinOps Observability
 
-
-
-* [Langfuse](https://langfuse.com) - Open-source LLM engineering and observability platform integrating seamlessly with LiteLLM, OpenAI, and LangChain for nested trace inspection, token cost analytics, and evals. ([Source Code](https://github.com))
-
-* [Arize Phoenix](https://arize.com) - Open-source AI observability and evaluation platform built on OpenTelemetry for tracing LLM gateway calls, spans, latency bottlenecks, and drift. ([Source Code](https://github.com))
-
-* [OpenLIT](https://openlit.io) - OpenTelemetry-native AI observability and FinOps platform capturing LLM gateway traces, token costs, GPU utilization metrics, and guardrail violations. ([Source Code](https://github.com))
-
-* [Traceloop OpenLLMetry](https://traceloop.com) - Set of open-source OpenTelemetry extensions providing instant end-to-end tracing across LLM providers, gateways, vector databases, and agent frameworks. ([Source Code](https://github.com))
-
-* [Comet Opik](https://comet.com) - Open-source LLM tracing and evaluation platform enabling nested span visualization, cost tracking, and production monitoring. ([Source Code](https://github.com))
-
-* [Lunary](https://lunary.ai) - Open-source observability, prompt management, and analytics toolkit for tracking production LLM costs, latency, and user feedback. ([Source Code](https://github.com))
-
-
+* **[Langfuse](https://github.com/langfuse/langfuse)** [![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers) - Open-source LLM engineering and observability platform integrating seamlessly with LiteLLM, OpenAI, and LangChain for nested trace inspection, token cost analytics, and evals.
+* **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers) - Open-source AI platform with native GenAI tracing (OpenTelemetry-compatible spans), evaluation harnesses, prompt versioning, and a model gateway for 100+ providers.
+* **[Comet Opik](https://github.com/comet-ml/opik)** [![GitHub stars](https://img.shields.io/github/stars/comet-ml/opik?style=social&color=white)](https://github.com/comet-ml/opik/stargazers) - Open-source LLM tracing and evaluation platform enabling nested span visualization, cost tracking, and production monitoring.
+* **[Arize Phoenix](https://github.com/Arize-ai/phoenix)** [![GitHub stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social&color=white)](https://github.com/Arize-ai/phoenix/stargazers) - Open-source AI observability and evaluation platform built on OpenTelemetry for tracing LLM gateway calls, spans, latency bottlenecks, and drift.
+* **[Traceloop OpenLLMetry](https://github.com/traceloop/openllmetry)** [![GitHub stars](https://img.shields.io/github/stars/traceloop/openllmetry?style=social&color=white)](https://github.com/traceloop/openllmetry/stargazers) - Set of open-source OpenTelemetry extensions providing instant end-to-end tracing across LLM providers, gateways, vector databases, and agent frameworks.
+* **[AgentOps](https://github.com/AgentOps-AI/agentops)** [![GitHub stars](https://img.shields.io/github/stars/AgentOps-AI/agentops?style=social&color=white)](https://github.com/AgentOps-AI/agentops/stargazers) - Open-source agent observability with session replay, cost and latency analytics, tool-call tracing, and evals for production AI agents.
+* **[Laminar](https://github.com/lmnr-ai/lmnr)** [![GitHub stars](https://img.shields.io/github/stars/lmnr-ai/lmnr?style=social&color=white)](https://github.com/lmnr-ai/lmnr/stargazers) - Open-source observability platform for AI agents (Rust + Postgres) with high-throughput tracing, SQL dashboards, and built-in evaluations.
+* **[OpenLIT](https://github.com/openlit/openlit)** [![GitHub stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers) - OpenTelemetry-native AI observability and FinOps platform capturing LLM gateway traces, token costs, GPU utilization metrics, and guardrail violations.
+* **[OpenInference](https://github.com/Arize-ai/openinference)** [![GitHub stars](https://img.shields.io/github/stars/Arize-ai/openinference?style=social&color=white)](https://github.com/Arize-ai/openinference/stargazers) - Open-source OpenTelemetry instrumentation spec and SDKs for LLM applications, the convention behind Phoenix and many tracing backends.
+* **[Langtrace](https://github.com/Scale3-Labs/langtrace)** [![GitHub stars](https://img.shields.io/github/stars/Scale3-Labs/langtrace?style=social&color=white)](https://github.com/Scale3-Labs/langtrace/stargazers) - OpenTelemetry-based open-source tracing and evaluation SDK for LLM apps, agents, and gateways with self-hostable dashboards.
 
 ### Cloud-Native & Envoy-Based AI API Gateways
 
-
-
-* [Envoy AI Gateway](https://envoyproxy.io) - Official open-source AI gateway built on Envoy Proxy providing token-based rate limiting, Prometheus/OTel metrics, and multi-provider routing. ([Source Code](https://github.com))
-
-* [Kong Gateway (OSS) with AI Plugins](https://konghq.com) - Cloud-native API gateway featuring open-source AI Proxy, AI Prompt Guard, AI Rate Limiting, and Prometheus/OpenTelemetry logging plugins. ([Source Code](https://github.com))
-
-* [Apache APISIX](https://apache.org) - High-performance open-source API gateway built on NGINX and LuaJIT with native `ai-proxy`, token rate-limiting, and observability plugins. ([Source Code](https://github.com))
-
-* [kgateway (formerly Gloo Gateway)](https://kgateway.dev) - CNCF open-source Kubernetes-native API and AI gateway supporting token telemetry, prompt enrichment, guardrail webhooks, and MCP routing. ([Source Code](https://github.com))
-
-* [Higress (Alibaba)](https://higress.cn) - Cloud-native open-source API gateway powered by Istio and Envoy offering AI proxy, token observability, and multi-model fallback capabilities. ([Source Code](https://github.com))
-
-
+* **[Kong Gateway (OSS) with AI Plugins](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers) - Cloud-native API gateway featuring open-source AI Proxy, AI Prompt Guard, AI Rate Limiting, and Prometheus/OpenTelemetry logging plugins.
+* **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers) - High-performance open-source API gateway built on NGINX and LuaJIT with native `ai-proxy`, token rate-limiting, and observability plugins.
+* **[Higress (Alibaba)](https://github.com/alibaba/higress)** [![GitHub stars](https://img.shields.io/github/stars/alibaba/higress?style=social&color=white)](https://github.com/alibaba/higress/stargazers) - Cloud-native open-source API gateway powered by Istio and Envoy offering AI proxy, token observability, and multi-model fallback capabilities.
+* **[kgateway (formerly Gloo Gateway)](https://github.com/kgateway-dev/kgateway)** [![GitHub stars](https://img.shields.io/github/stars/kgateway-dev/kgateway?style=social&color=white)](https://github.com/kgateway-dev/kgateway/stargazers) - CNCF open-source Kubernetes-native API and AI gateway supporting token telemetry, prompt enrichment, guardrail webhooks, and MCP routing.
+* **[Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white)](https://github.com/envoyproxy/ai-gateway/stargazers) - Official open-source AI gateway built on Envoy Proxy providing token-based rate limiting, Prometheus/OTel metrics, and multi-provider routing.
 
 ### Intelligent Model Routers, Load Balancers & Semantic Caching
 
-
-
-* [RouteLLM (LMSYS)](https://github.com) - Open-source framework for serving and evaluating ML-driven LLM routers that dynamically balance cost and quality across models.
-
-* [Arch Gateway (Katanemo)](https://github.com) - Intelligent open-source prompt and edge gateway built on Envoy for intent-based routing, resilience, and observability across agentic workloads.
-
-* [GPTCache (Zilliz)](https://github.com) - Open-source semantic cache library for storing and retrieving LLM responses based on vector similarity to reduce gateway latency and API spend.
-
-
+* **[GPTCache (Zilliz)](https://github.com/zilliztech/GPTCache)** [![GitHub stars](https://img.shields.io/github/stars/zilliztech/GPTCache?style=social&color=white)](https://github.com/zilliztech/GPTCache/stargazers) - Open-source semantic cache library for storing and retrieving LLM responses based on vector similarity to reduce gateway latency and API spend.
+* **[Arch Gateway (Katanemo)](https://github.com/katanemo/archgw)** [![GitHub stars](https://img.shields.io/github/stars/katanemo/archgw?style=social&color=white)](https://github.com/katanemo/archgw/stargazers) - Intelligent open-source prompt and edge gateway built on Envoy for intent-based routing, resilience, and observability across agentic workloads.
+* **[RouteLLM (LMSYS)](https://github.com/lm-sys/RouteLLM)** [![GitHub stars](https://img.shields.io/github/stars/lm-sys/RouteLLM?style=social&color=white)](https://github.com/lm-sys/RouteLLM/stargazers) - Open-source framework for serving and evaluating ML-driven LLM routers that dynamically balance cost and quality across models.
 
 ### Self-Hosted Inference Telemetry & GPU Monitoring
 
-
-
-* [vLLM Production Stack / AIBrix](https://github.com) - Cloud-native open-source control plane for vLLM offering KV-cache-aware routing, Prometheus metrics, and distributed inference load balancing.
-
-* [NVIDIA DCGM Exporter](https://github.com) - Official open-source Prometheus exporter for monitoring GPU health, memory, power, and inference utilization behind self-hosted AI gateways.
-
-* [Grafana + Prometheus LLM Dashboards](https://grafana.com) - Open-source observability stack widely paired with LiteLLM, vLLM, and OpenLLMetry to visualize TTFT (Time to First Token), TPOT, and token spend. ([Source Code](https://github.com))
-
+* **[Grafana + Prometheus LLM Dashboards](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) - Open-source observability stack widely paired with LiteLLM, vLLM, and OpenLLMetry to visualize TTFT (Time to First Token), TPOT, and token spend.
+* **[vLLM Production Stack / AIBrix](https://github.com/vllm-project/production-stack)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/production-stack?style=social&color=white)](https://github.com/vllm-project/production-stack/stargazers) - Cloud-native open-source control plane for vLLM offering KV-cache-aware routing, Prometheus metrics, and distributed inference load balancing.
+* **[NVIDIA DCGM Exporter](https://github.com/NVIDIA/dcgm-exporter)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/dcgm-exporter?style=social&color=white)](https://github.com/NVIDIA/dcgm-exporter/stargazers) - Official open-source Prometheus exporter for monitoring GPU health, memory, power, and inference utilization behind self-hosted AI gateways.
 
 
 ---
