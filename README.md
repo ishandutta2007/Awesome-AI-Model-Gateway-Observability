@@ -1,5 +1,7 @@
 # Awesome AI Model Gateway & Observability 🛰️
 
+![Animated banner: Awesome AI Model Gateway & Observability — AI gateways, LLM proxies, OpenTelemetry tracing and FinOps](assets/banner.svg)
+
 **The curated list of AI gateways, LLM proxies, model routers and OpenTelemetry-native LLM observability platforms — open-source and commercial, with real pricing and free-tier limits.**
 
 If you are searching for an **AI gateway**, an **LLM proxy**, a **unified LLM API**, **LLM observability**, **LLM tracing with OpenTelemetry**, **LLM cost tracking / FinOps**, **semantic caching**, **token rate limiting**, or a **model router** that balances cost, latency and quality across OpenAI, Anthropic, Gemini, Bedrock, Azure and self-hosted models, this list is for you.
