@@ -1,44 +1,39 @@
-# Awesome-AI-Model-Gateway-Observability
+# Awesome AI Model Gateway & Observability 🛰️
 
-# Awesome AI Model Gateway & Observability [![Awesome](https://awesome.re)](https://awesome.re)
+**The curated list of AI gateways, LLM proxies, model routers and OpenTelemetry-native LLM observability platforms — open-source and commercial, with real pricing and free-tier limits.**
 
+If you are searching for an **AI gateway**, an **LLM proxy**, a **unified LLM API**, **LLM observability**, **LLM tracing with OpenTelemetry**, **LLM cost tracking / FinOps**, **semantic caching**, **token rate limiting**, or a **model router** that balances cost, latency and quality across OpenAI, Anthropic, Gemini, Bedrock, Azure and self-hosted models, this list is for you.
 
+Every project below is maintained, production-used and ranked by GitHub stars. The commercial section is a side-by-side comparison of entry-tier prices, free-forever quotas and company size, so you can shortlist an AI gateway or LLM observability vendor in minutes instead of reading twelve pricing pages.
 
-Top AI Model Gateway Observability (Opensource) 🌟 Star if you like it! 🌟
+## What you will find in this list
 
+- 🔀 **AI gateways and LLM proxies** — OpenAI-compatible endpoints with retries, fallbacks, virtual keys, budgets and built-in telemetry.
+- 📈 **OpenTelemetry-native LLM tracing** — span-level traces, prompt/response logging and evaluation for LLM and agent workloads.
+- 💸 **LLM FinOps and cost observability** — token spend attribution, per-user and per-key cost dashboards, budget alerts.
+- 🧠 **Model routers, load balancers and semantic caches** — route each prompt to the cheapest model that still meets your quality bar.
+- ☁️ **Cloud-native and Envoy-based AI API gateways** — token-aware rate limiting for Kong, APISIX, Higress, kgateway and Envoy.
+- 🖥️ **Self-hosted inference telemetry** — vLLM and GPU monitoring with Prometheus, Grafana and DCGM.
+- 🏢 **SaaS AI gateway and observability platforms** — pricing, free tiers and vendor size in one table.
 
+## Who this list is for
 
-A curated list of the best open-source AI model gateways & observability software, unified LLM proxies & routers with real-time telemetry, OpenTelemetry-native LLM tracing & FinOps cost-tracking platforms, cloud-native API gateways with AI observability plugins, semantic caching & rate-limiting engines, and commercial SaaS AI gateway & observability platforms.
-
-
+Platform engineers and SREs running LLM traffic in production, AI engineers choosing a gateway or tracing backend, and FinOps teams who need per-team token cost attribution. Whether you self-host LiteLLM, Langfuse or Envoy AI Gateway, or buy Datadog, Databricks or Cloudflare, the goal is the same: **observe every model call, control spend, and keep latency predictable**.
 
 ## Contents
 
-
-
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
 - [Open-Source Software](#open-source-software)
-
   - [Unified LLM Proxies & Gateways with Built-In Observability](#unified-llm-proxies--gateways-with-built-in-observability)
-
   - [OpenTelemetry-Native LLM Tracing, Analytics & FinOps Observability](#opentelemetry-native-llm-tracing-analytics--finops-observability)
-
   - [Cloud-Native & Envoy-Based AI API Gateways](#cloud-native--envoy-based-ai-api-gateways)
-
   - [Intelligent Model Routers, Load Balancers & Semantic Caching](#intelligent-model-routers-load-balancers--semantic-caching)
-
   - [Self-Hosted Inference Telemetry & GPU Monitoring](#self-hosted-inference-telemetry--gpu-monitoring)
-
 - [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
 - [Contributing](#contributing)
-
 - [License](#license)
 
-
-
 ---
-
-
 
 ## Open-Source Software
 
